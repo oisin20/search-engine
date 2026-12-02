@@ -27,7 +27,7 @@ while agenda:
             headers={"User-Agent": "Mozilla/5.0"},
             timeout=15,
         )
-    except requests.RequestException as exc:
+    except requests.RequestException as exc: #handle exceptions
         print("Request failed:", url, exc)
         continue
 
